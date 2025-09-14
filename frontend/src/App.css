@@ -1,0 +1,151 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+.converter {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.drop-area {
+  border: 2px dashed #007bff;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  background-color: #f8f9fa;
+  width: 100%;
+}
+
+.drop-area:hover {
+  background-color: #e9ecef;
+  border-color: #0056b3;
+}
+
+.drop-area p {
+  margin: 0;
+  color: #495057;
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: #6c757d !important;
+  margin-top: 0.5rem;
+}
+
+.file-list {
+  width: 100%;
+  text-align: left;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.file-list h3 {
+  margin-top: 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.file-list ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.file-list li {
+  padding: 0.5rem;
+  border-bottom: 1px solid #dee2e6;
+  font-size: 0.9rem;
+  color: #495057;
+}
+
+.file-list li:last-child {
+  border-bottom: none;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  justify-content: center;
+}
+
+button {
+  padding: 0.75rem 1.5rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s;
+  min-width: 120px;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+button:last-child {
+  background-color: #6c757d;
+}
+
+button:last-child:hover:not(:disabled) {
+  background-color: #5a6268;
+}
+
+.message {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  width: 100%;
+  text-align: center;
+}
+
+.message:not(:empty) {
+  border: 1px solid #007bff;
+  background-color: #e3f2fd;
+  color: #0d47a1;
+}
+
+.message.error {
+  border-color: #dc3545;
+  background-color: #f8d7da;
+  color: #721c24;
+}
